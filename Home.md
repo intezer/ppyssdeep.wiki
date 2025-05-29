@@ -1,1 +1,1 @@
-Takeover . !
+pure python ssdeep hash
